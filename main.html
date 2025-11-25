@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>finals portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
+
+body {
+  background: linear-gradient(to bottom right, #fdf1ff, #e7f0ff, #ffeaf1);
+  color: #e76fb3;
+  overflow-x: hidden;
+}
+
+section {
+  padding: 6rem 2rem;
+}
+
+h1, h2, h3 {
+  color: #000000;
+  text-align: center;
+}
+
+p {
+  max-width: 700px;
+  margin: 0.5rem auto;
+  text-align: center;
+  opacity: 0.8;
+  color: #e76fb3;
+}
+
+nav {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(10px);
+  z-index: 999;
+}
+
+.logo {
+  font-weight: bold;
+}
+
+nav a {
+  margin-left: 1.5rem;
+  text-decoration: none;
+  color: #000000;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+nav a:hover {
+  color: #e76fb3;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  padding-top: 10rem;
+}
+
+.hero img {
+  width: 270px;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(231, 111, 179, 0.5);
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0); }
+}
+
+.hero h1 span {
+  color: #e76fb3;
+  font-weight: 800;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
+
+body {
+  background: linear-gradient(to bottom right, #fdf1ff, #e7f0ff, #ffeaf1);
+  color: #e76fb3;
+  overflow-x: hidden;
+}
+
+section {
+  padding: 4rem 1.5rem;
+}
+
+h1, h2, h3 {
+  color: #000000;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+p {
+  max-width: 650px;
+  margin: 0.4rem auto; 
+  text-align: center;
+  opacity: 0.85;
+  line-height: 1.5; 
+  color: #e76fb3;
+}
+
+nav {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  padding: 0.8rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(10px);
+  z-index: 999;
+}
+
+.logo {
+  font-weight: bold;
+}
+
+nav a {
+  margin-left: 1rem;
+  text-decoration: none;
+  color: #000000;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+nav a:hover {
+  color: #e76fb3;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding-top: 8rem;
+}
+
+.hero img {
+  width: 250px;
+  border-radius: 18px;
+  box-shadow: 0 0 25px rgba(231, 111, 179, 0.5);
+  animation: float 4s ease-in-out infinite;
+}
+
+.about-box {
+  max-width: 750px;
+  margin: 1.5rem auto;
+  padding: 1.5rem;
+  background: rgba(255,255,255,0.5);
+  border-radius: 18px;
+  box-shadow: 0 0 15px rgba(231, 111, 179, 0.3);
+  border: 3px solid white;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1.5rem;
+  max-width: 955px;
+  margin: 1.5rem auto;
+  padding: 1.5rem;
+  background: rgba(255,255,255,0.5);
+  border-radius: 18px;
+  box-shadow: 0 0 15px rgba(231, 111, 179, 0.3);
+  border: 3px solid white;
+  justify-items: center;
+}
+
+.skill {
+  padding: 1.2rem;
+  background: rgba(255,255,255,0.6);
+  border-radius: 16px;
+  box-shadow: 0 0 12px rgba(231, 111, 179, 0.25);
+  text-align: center;
+  font-weight: 600;
+  transition: 0.3s;
+  width: 100%;
+  color: #e76fb3;
+}
+
+.skill:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 20px rgba(231, 111, 179, 0.35);
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: rgba(255,255,255,0.5);
+  border-radius: 18px;
+  box-shadow: 0 0 15px rgba(231, 111, 179, 0.3);
+  border: 3px solid white;
+}
+
+.project-card {
+  background: rgba(255,255,255,0.7);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(231, 111, 179, 0.35);
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 30px rgba(231, 111, 179, 0.45);
+}
+
+.project-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.project-content {
+  padding: 1.2rem;
+  text-align: center;
+  color: #e76fb3;
+}
+
+.contact-box {
+  max-width: 650px;
+  margin: 1.5rem auto;
+  background: rgba(255,255,255,0.6);
+  padding: 1.5rem;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(231, 111, 179, 0.3);
+  border: 3px solid white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #e76fb3;
+}
+
+.contact-box a {
+  display: block;
+  margin-top: 0.8rem;
+  padding: 0.7rem 1.3rem;
+  background: #e76fb3;
+  color: white;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.contact-box a:hover {
+  background: #d46a9e;
+}
+
+h2 {
+  display: block;
+  margin: 0 auto;
+  padding: 0.5rem 1rem;
+  background: rgba(255,255,255,0.8);
+  border: 3px solid white;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(255,255,255,0.5);
+  margin-bottom: 1rem;
+  text-align: center;
+  width: fit-content;
+  color: #000000;
+}
+
+footer {
+  padding: 1.5rem;
+  text-align: center;
+  opacity: 0.7;
+  margin-top: 1.5rem;
+  color: #e76fb3;
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+  <div class="logo">CLAIRE'S PORTFOLIO 𐔌՞ ܸ.ˬ.ܸ՞𐦯</div>
+  <div>
+    <a href="#home" onclick="scrollToSection('home')">𑣲 HOME</a>
+    <a href="#about" onclick="scrollToSection('about')">𑣲 ABOUT ME</a>
+    <a href="#skills" onclick="scrollToSection('skills')">𑣲 SKILLS</a>
+    <a href="#projects" onclick="scrollToSection('projects')">𑣲 PROJECTS</a>
+    <a href="#contact" onclick="scrollToSection('contact')">𑣲 CONTACT ME</a>
+  </div>
+</nav>
+
+<section id="home" class="hero">
+  <img src="my_image.jfif" alt="my pic meow">
+  <h1>˶ˊᜊˋ˶ hello! you can call me <span>claire!</span> ✧</h1>
+  <p>a creative ui/ux developer who loves creating art and bringing it to life with code.</p>
+</section>
+
+<section id="about">
+  <h2>꒰ঌ ABOUT ME ໒꒱</h2>
+  <div class="about-box">
+    <p>
+      Hi! I'm <span style="color: black;">Claire</span>, a creative developer with a passion for crafting cozy, immersive experiences on the web. I love exploring the intersection of art and technology, whether it’s through UI/UX design, animating, or interactive web art. I like experimenting with coding games, character designs, and bringing all my ideas to life. ♡ I’m fascinated by the little details that make digital experiences feel warm and inviting, from user interactions to visuals. Beyond code, I enjoy creating environments and interfaces that feel alive and full of personality. I love turning imaginative concepts into interactive realities that people can enjoy and connect with.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>꒰ঌ SKILLS ໒꒱</h2>
+  <div class="skills-grid">
+    <div class="skill">꒰𑣲 HTML</div>
+    <div class="skill">꒰𑣲 CSS</div>
+    <div class="skill">꒰𑣲 UI/UX Design</div>
+    <div class="skill">꒰𑣲 Javascript</div>
+    <div class="skill">꒰𑣲 Python</div>
+    <div class="skill">꒰𑣲 Flutter</div>
+    <div class="skill">꒰𑣲 Dart</div>
+    <div class="skill">꒰𑣲 Digital Art</div>
+    <div class="skill">꒰𑣲 Animations</div>
+    <div class="skill">꒰𑣲 3D Modelling</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>꒰ঌ MY PROJECTS ໒꒱</h2>
+
+  <div class="projects-grid">
+
+    <div class="project-card">
+      <img src="Screenshot 2025-11-25 211427.png"alt="art commission">
+      <div class="project-content">
+        <h3>✧ ART COMMISSION WEBPAGE</h3>
+        <p>Designed using Carrd! this webpage showcases my art commissions and interactive layout so clients can navigate my contacts, prices, etc.</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="Screenshot 2025-08-31 002732.png"alt="3d modelling">
+      <div class="project-content">
+        <h3>✧ 3D AVATAR MODEL REDESIGNING</h3>
+        <p>Redesigned a 3D Model using the VRChat Companion tools. It's also coded to edit the PhysBones and textures to be compatible with PC, IoS, and Android.</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="Screenshot 2025-11-25 214238.png"alt="mobile portfolio">
+      <div class="project-content">
+        <h3>✧ MOBILE PORTFOLIO</h3>
+        <p>Created a mobile-friendly portfolio interface using FlutLab, with smooth navigation and interactive components.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>꒰ঌ CONTACT ME ໒꒱</h2>
+  <div class="contact-box">
+    <p>Want to work together or say hi? ♡</p>
+    <a href="mailto:ceniaclaire.belaguas@cpu.edu.ph">email</a>
+  </div>
+</section>
+
+<footer>
+  ✧ Copyright 2025 <span style="color: black;">Cenia Claire L. Belaguas</span>. All rights reserved. ✧
+</footer>
+
+<script>
+function scrollToSection(sectionId) {
+  const section = document.getElementById(sectionId);
+  if (section) {
+    section.scrollIntoView({ behavior: 'smooth' });
+  }
+}
+</script>
+
+</body>
+</html>
